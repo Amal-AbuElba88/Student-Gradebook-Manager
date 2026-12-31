@@ -38,4 +38,11 @@ The system performs calculations across rows and structural axes seamlessly:
 * **Section ID:** 201
 * **Instructor:** Eng. Abd Elkarim Abu Samra
 * **Developer:** Amal Ahmed Abu Elba
-* **Student ID:** 220231850
+
+## How to run
+
+Install NumPy, then run the main Python file from the terminal and follow the interactive menu.
+
+```bash
+pip install numpy
+```
